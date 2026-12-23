@@ -1,0 +1,10 @@
+runs/
+sample/
+data/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.jsonl
+*.jsonl.gz

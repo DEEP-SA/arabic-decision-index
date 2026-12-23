@@ -1,0 +1,18 @@
+[project]
+name = "arabic-decision-index"
+version = "0.3.0"
+description = "Arabic Decision Index (ADI): run a model on the benchmark and score it"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
