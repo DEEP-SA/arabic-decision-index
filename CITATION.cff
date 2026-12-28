@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "If you use the Arabic Decision Index, please cite it, the Decision Index, and the papers of the benchmarks you report on."
 title: "Arabic Decision Index (ADI), Edition 0.3"
 type: dataset
+version: "0.3.0"
+date-released: "2026-12-28"
 authors:
   - family-names: Almutairi
     given-names: Waleed
     affiliation: deep.sa
-year: 2026
 url: "https://huggingface.co/datasets/DeepForAI/arabic-decision-index"
+repository-code: "https://github.com/DEEP-SA/arabic-decision-index"
 license: CC-BY-NC-SA-4.0
